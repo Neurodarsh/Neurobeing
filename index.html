@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Alex Chen - Neurosurgery</title>
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .bg-pattern {
+            background-image: linear-gradient(to right, #e5e7eb 1px, transparent 1px),
+                              linear-gradient(to bottom, #e5e7eb 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 antialiased">
+
+    <!-- Header & Hero Section -->
+    <header class="relative overflow-hidden">
+        <div class="absolute inset-0 z-0 bg-pattern opacity-50"></div>
+        <div class="relative z-10 container mx-auto px-4 py-16 sm:py-24 md:py-32 flex flex-col items-center text-center">
+            <div class="w-24 h-24 sm:w-32 sm:h-32 rounded-full overflow-hidden mb-6">
+                <img src="https://placehold.co/128x128/60a5fa/ffffff?text=AC" alt="Dr. Alex Chen" class="w-full h-full object-cover">
+            </div>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+                Dr. Alex Chen
+            </h1>
+            <p class="mt-4 text-xl sm:text-2xl text-gray-600 font-medium">
+                Board-Certified Neurosurgeon
+            </p>
+            <div class="mt-8 flex flex-wrap justify-center gap-4">
+                <a href="#about" class="px-6 py-3 rounded-full text-white bg-blue-600 hover:bg-blue-700 transition-colors duration-300 shadow-md">About Me</a>
+                <a href="#services" class="px-6 py-3 rounded-full text-blue-600 border border-blue-600 hover:bg-blue-50 transition-colors duration-300 shadow-md">My Expertise</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <!-- About Section -->
+        <section id="about" class="bg-white rounded-3xl p-8 sm:p-12 mb-12 shadow-lg">
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 text-center mb-6">About Dr. Chen</h2>
+            <div class="max-w-3xl mx-auto text-lg text-gray-700 space-y-4">
+                <p>
+                    Dr. Alex Chen is a highly skilled and compassionate neurosurgeon with over 15 years of experience specializing in complex brain and spine surgeries. He is dedicated to providing personalized, state-of-the-art care to his patients, utilizing the latest advancements in surgical techniques and technology.
+                </p>
+                <p>
+                    Dr. Chen completed his medical degree at a prestigious university, followed by a demanding residency in neurosurgery and a fellowship in minimally invasive spine surgery. He is committed to both clinical excellence and ongoing research, with numerous publications in peer-reviewed journals.
+                </p>
+                <p>
+                    His philosophy of care centers on a collaborative approach, working closely with patients and their families to develop a comprehensive treatment plan that addresses their unique needs and goals.
+                </p>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="bg-gray-50 rounded-3xl p-8 sm:p-12 mb-12 shadow-lg">
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 text-center mb-10">Areas of Expertise</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1: Brain Tumors -->
+                <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-100 text-blue-600 mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 13h6m-3-3v6m5 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Brain Tumor Surgery</h3>
+                    <p class="text-gray-600">
+                        Specializing in the resection of both benign and malignant brain tumors, including gliomas, meningiomas, and pituitary adenomas.
+                    </p>
+                </div>
+                <!-- Service Card 2: Spinal Surgery -->
+                <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-100 text-blue-600 mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Complex Spinal Surgery</h3>
+                    <p class="text-gray-600">
+                        Expertise in treating a wide range of spinal conditions, from degenerative disc disease to spinal deformities and tumors.
+                    </p>
+                </div>
+                <!-- Service Card 3: Vascular Neurosurgery -->
+                <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-100 text-blue-600 mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"></path><path d="M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Vascular Neurosurgery</h3>
+                    <p class="text-gray-600">
+                        Proficient in surgical and endovascular treatments for cerebral aneurysms, arteriovenous malformations (AVMs), and stroke.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-blue-600 text-white rounded-3xl p-8 sm:p-12 shadow-lg">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-6">Contact & Appointments</h2>
+            <div class="max-w-2xl mx-auto text-center text-lg space-y-4">
+                <p>
+                    To schedule a consultation or for more information about my practice, please contact us.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="mailto:info@yourclinic.com" class="px-6 py-3 rounded-full text-blue-600 bg-white hover:bg-gray-100 transition-colors duration-300 font-semibold shadow-md">
+                        Email Us
+                    </a>
+                    <a href="tel:+15551234567" class="px-6 py-3 rounded-full text-white border border-white hover:bg-white hover:text-blue-600 transition-colors duration-300 font-semibold shadow-md">
+                        Call (555) 123-4567
+                    </a>
+                </div>
+                <p class="mt-6 text-sm">
+                    123 Medical Plaza, Suite 400, Your City, ST 12345
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-6">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <p>&copy; 2025 Dr. Alex Chen. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
